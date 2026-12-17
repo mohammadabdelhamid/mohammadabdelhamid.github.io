@@ -191,7 +191,6 @@ p{margin:0}
 .case__meta div{display:grid;grid-template-columns:78px 1fr;gap:12px;padding-top:12px;border-top:1px solid var(--line)}
 .case__meta dt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6E736C;padding-top:2px}
 .case__meta dd{margin:0;font-size:13.5px;color:var(--text)}
-.case__aside .btn{margin-top:26px;padding:12px 18px;font-size:13px;white-space:nowrap}
 
 .shot{margin:0;overflow:hidden;border-radius:8px;background:var(--panel-2);border:1px solid var(--line)}
 .shot img{width:100%;display:block;transform:scale(1.001);transition:transform 1.2s var(--ease)}
