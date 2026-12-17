@@ -169,6 +169,8 @@ p{margin:0}
 .marquee__track .sep{color:var(--lime);-webkit-text-stroke:0;font-size:clamp(16px,2.6vw,26px)}
 @keyframes marquee{to{transform:translateX(-50%)}}
 
+.work{padding-top:clamp(56px,8vw,110px)}
+
 /* ---------- sections ---------- */
 .section-head{margin-bottom:clamp(40px,6vw,80px)}
 .section-head__title{font-size:clamp(32px,6.4vw,64px);letter-spacing:-.035em}
@@ -213,6 +215,7 @@ p{margin:0}
   margin-bottom:10px;font-family:var(--font-body);font-weight:600;
 }
 .story__item p{color:#C9CDC6;font-size:15.5px;line-height:1.72;max-width:66ch}
+.story__item p + p{margin-top:12px}
 
 /* ---------- more work ---------- */
 .more{padding-block:clamp(56px,8vw,110px);border-top:1px solid var(--line)}
