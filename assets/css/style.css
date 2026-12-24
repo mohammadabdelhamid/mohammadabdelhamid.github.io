@@ -349,3 +349,14 @@ p{margin:0}
   .shot--hero img{transform:none!important}
   .cursor{display:none}
 }
+
+/* The remaining More work cards end with a wide ServGuest feature row. */
+@media (min-width:768px){
+  .more__grid > .tile--feature{
+    grid-column:1 / -1;
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(20px,3vw,40px);
+    align-items:start;
+  }
+}
